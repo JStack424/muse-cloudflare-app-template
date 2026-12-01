@@ -1,0 +1,104 @@
+/* Shared core-component appearance. Dynamic layout stays in component JSX. */
+.ui-surface {
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+.ui-modal-backdrop { background: var(--overlay); backdrop-filter: blur(4px); }
+.ui-modal-surface {
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-modal);
+}
+.ui-button {
+  min-height: 44px;
+  border-radius: var(--radius-md);
+  padding: .625rem 1rem;
+  font-weight: 800;
+  transition: opacity var(--motion-fast) ease, transform var(--motion-fast) ease, background-color var(--motion-fast) ease;
+}
+.ui-button:active:not(:disabled) { transform: scale(.99); }
+.ui-button:disabled { cursor: not-allowed; opacity: .55; }
+.ui-button--primary { color: var(--on-accent); background: var(--accent); }
+.ui-button--secondary { color: var(--text); background: var(--bg); border: 1px solid var(--border); }
+.ui-button--danger { color: var(--on-accent); background: var(--crit); }
+.ui-icon-button {
+  display: grid;
+  min-width: 44px;
+  min-height: 44px;
+  place-items: center;
+  border-radius: 999px;
+  color: var(--dim);
+}
+.ui-icon-button:hover { background: var(--surface-2); }
+.ui-field {
+  min-height: 44px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.ui-field::placeholder { color: var(--dim-2); }
+.ui-field:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.ui-chip { color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 999px; }
+.ui-chip[aria-pressed="true"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
+.ui-status--critical { color: var(--crit); }
+.ui-status--warning { color: var(--warning); }
+.ui-status--success { color: var(--success); }
+.ui-status--planning { color: var(--status-planning); }
+.ui-status--handoff { color: var(--status-handoff); }
+
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
+
+.app-scroll-panel {
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+}
+
+/* One complete turn confirms a manual refresh, even when cached data is instant. */
+.refresh-icon-spin {
+  display: inline-block;
+  animation: refresh-icon-turn 650ms ease-in-out both;
+}
+@keyframes refresh-icon-turn {
+  to { transform: rotate(360deg); }
+}
+.version-update-toast {
+  animation: version-update-enter 180ms ease-out both;
+}
+.version-update-spinner {
+  animation: refresh-icon-turn 700ms linear infinite;
+}
+@keyframes version-update-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.feedback-edge-drawer {
+  transition: transform 300ms cubic-bezier(.22, .8, .2, 1), box-shadow 200ms ease;
+  will-change: transform;
+  contain: layout;
+}
+.feedback-edge-drawer[data-dragging="true"] {
+  transition: none;
+  cursor: grabbing;
+  user-select: none;
+}
+.feedback-edge-drawer[data-open="false"] .feedback-drawer-surface {
+  box-shadow: 0 4px 18px rgb(0 0 0 / .18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .refresh-icon-spin,
+  .version-update-toast,
+  .version-update-spinner { animation-duration: 1ms; animation-iteration-count: 1; }
+  .feedback-edge-drawer { transition-duration: 1ms; }
+}
+
+/* ModalShell dialog: in-flow child of the scrolling backdrop (iOS-safe). */
+.cb-ms-dialog { margin: auto 0; flex-shrink: 0; width: 100%; }

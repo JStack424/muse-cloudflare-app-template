@@ -1,0 +1,158 @@
+{
+  "package": "Muse + Cloudflare Builder Playbook",
+  "version": "1.0.0",
+  "generated": "2026-10-12",
+  "purpose": "Portable reference material for recipient-owned Muse and Cloudflare app work.",
+  "cloud_mutations_on_import": false,
+  "manifest_excludes": [
+    "MANIFEST.json",
+    "CHECKSUMS.sha256"
+  ],
+  "files": [
+    {
+      "path": "ALL-IN-ONE.md",
+      "bytes": 81365,
+      "sha256": "6167c3badf804040b5846b2fbc91457d4b6be905c3a7a857b79ee4d29e7f6225"
+    },
+    {
+      "path": "AUDIT-REPORT.txt",
+      "bytes": 1552,
+      "sha256": "2dee743ccd45e23a6b5a7f78a1785e3051379c8de7e0a3a4ee22c9caa910ae0a"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 456,
+      "sha256": "33c72dec69dcea7ae3e0afe9e90d910864941635a906c385ab50043a4c3dd7f3"
+    },
+    {
+      "path": "EMAIL-COVER.txt",
+      "bytes": 756,
+      "sha256": "81f43e9f48996f9d9649841fadf8cf770ff03a35417ad6ea3adbf08c687b7ed8"
+    },
+    {
+      "path": "HANDOFF-TO-MUSE.txt",
+      "bytes": 2837,
+      "sha256": "61cfbf7992a699308ae2ffb7e6760686749b4cd8922c402da6aa71f0948c9278"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 3216,
+      "sha256": "4d989c1dd15f79bb2b45159df66c14f71131acac00e812fdf511ba595c100f25"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2260,
+      "sha256": "866dd01c2f7c258dbcdd24d566bfa435240ae8d4f7a8ef84add266fee2b83370"
+    },
+    {
+      "path": "START-HERE.md",
+      "bytes": 4464,
+      "sha256": "16445341e62bd37f2dc9de8eb0b655c1af52b49d6f7aa3490a97c2c728385694"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "path": "advanced/feedback-automation.md",
+      "bytes": 4836,
+      "sha256": "6b6b0b97eb588820898ee2449ab4d15133e9823713272a3efad4921890c6c9e0"
+    },
+    {
+      "path": "case-studies/word-game-d1-row-read-incident.md",
+      "bytes": 2860,
+      "sha256": "ea05378fd86c7a26901d6732a0b847312a60b7a7ad76a1550137020b7f50d983"
+    },
+    {
+      "path": "checklists/project-and-release.md",
+      "bytes": 4100,
+      "sha256": "0d46af14c79ab525647e03793b7bf84f8701d95b7a0b2924ddafced66fa523f2"
+    },
+    {
+      "path": "core/01-principles.md",
+      "bytes": 4259,
+      "sha256": "8a43192a1c1a91ad45ccf837992e1b4ddddf8d939b386461a11f8a1e77b91ed0"
+    },
+    {
+      "path": "core/02-clean-machine-setup.md",
+      "bytes": 5179,
+      "sha256": "09830c3ddefd7d707c105d04aca5eee0ebbde929555a852d70eaa926eaa62e64"
+    },
+    {
+      "path": "core/03-architecture-and-storage.md",
+      "bytes": 4753,
+      "sha256": "8107a4064984f9001ecf43d0376b007ec4b0774d70862ccf4a30c67e65bb21ce"
+    },
+    {
+      "path": "core/04-security-and-auth.md",
+      "bytes": 4875,
+      "sha256": "2c0b1d0e892b1834712947535d29380933c5a6c155791c58ff5c00ea3ffdde8d"
+    },
+    {
+      "path": "core/05-git-testing-deployment.md",
+      "bytes": 4627,
+      "sha256": "f57f50e4bb445393eda429fd5429e894edeb8fce468c82a7cef2b5a0b00b2603"
+    },
+    {
+      "path": "core/06-capacity-and-cost.md",
+      "bytes": 4181,
+      "sha256": "f5ab6176800c50e84662e43ad352e2db2ef7b05c0eb3beaffdf36d3a36660ca6"
+    },
+    {
+      "path": "core/07-operations-recovery.md",
+      "bytes": 4102,
+      "sha256": "70baa30047bf5fdc9ccac7ce7e5e1a93b2dcd12ba4de2a72501896f3054b8aad"
+    },
+    {
+      "path": "core/08-mobile-pwa-icons.md",
+      "bytes": 3191,
+      "sha256": "0288b013495903a3e4ac1e6116f83c3f74c0bcafbee93fa501d51197448bdc4d"
+    },
+    {
+      "path": "reference/cloudflare-limits-checked-2026-10-12.md",
+      "bytes": 1993,
+      "sha256": "a05035bd0251519e9ce44d0f38dcb3fbc0eb0895787f1d9b3961d8d6ce4d6fb5"
+    },
+    {
+      "path": "reference/glossary.md",
+      "bytes": 2958,
+      "sha256": "a32f19168aead1f936e44de3514d88423b2ffcef44b36ab8aaab1652635e5f14"
+    },
+    {
+      "path": "reference/official-links.md",
+      "bytes": 884,
+      "sha256": "e1d3c0ab350de0d59640d80e1a269fbc5b10c0162d13cfaffd7fb77c41e391c3"
+    },
+    {
+      "path": "runbooks/incident-and-recovery.md",
+      "bytes": 5251,
+      "sha256": "4d8a82b8e3e55c68d38ab5560d1b9fabb172572c401b100a5ce189a275c0b1a2"
+    },
+    {
+      "path": "templates/AGENTS.example.md",
+      "bytes": 2135,
+      "sha256": "24aaf4ddd33ff811e1ca1b63b13742ba7e450d097450f4839aade3e9580678af"
+    },
+    {
+      "path": "templates/capacity-plan.md",
+      "bytes": 1347,
+      "sha256": "8c1dca7d711925b67b2e9a32c51aa26c50c15d0d2b510be096fb86b8ec2c01b9"
+    },
+    {
+      "path": "templates/deploy-wrapper.example.sh",
+      "bytes": 1301,
+      "sha256": "08b321377d8595d25387d4609d2099e2b33c699b53ccc5dedc57d609089bd976"
+    },
+    {
+      "path": "templates/operator-inventory.md",
+      "bytes": 1566,
+      "sha256": "d397d14a731749d0b8f9675a00959674e6089db991bbfe94c6b7b82e94e936fe"
+    },
+    {
+      "path": "templates/project-intake.md",
+      "bytes": 1238,
+      "sha256": "85da89c8e5c9288fd7e1c421d6ed82d5d8a9dfe0b82b48d65d19de556c4caf24"
+    }
+  ]
+}

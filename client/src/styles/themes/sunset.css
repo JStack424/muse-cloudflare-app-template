@@ -1,0 +1,48 @@
+/* Complete palette override: every app color token has light and dark values. */
+:root[data-app-theme="sunset"] {
+  --bg: #FFF1E8;
+  --surface: #FFFAF6;
+  --surface-2: #F7DDD7;
+  --text: #3A1D2B;
+  --dim: #765263;
+  --dim-2: #9C7180;
+  --border: #E8C5C4;
+  --accent: #B83A52;
+  --accent-soft: #FAD8D4;
+  --on-accent: #FFFFFF;
+  --focus-ring: #8A2843;
+  --crit: #A52A35;
+  --warning: #9B5B00;
+  --success: #28733D;
+  --status-planning: #7648A8;
+  --status-handoff: #166F88;
+  --overlay: rgb(49 16 31 / 0.58);
+  --overlay-soft: rgb(49 16 31 / 0.46);
+  --shadow-card: 0 1px 2px rgb(66 27 40 / 0.06), 0 8px 24px -5px rgb(89 33 48 / 0.13);
+  --shadow-modal: 0 24px 70px rgb(49 16 31 / 0.32);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-app-theme="sunset"] {
+    --bg: #21131A;
+    --surface: #311C26;
+    --surface-2: #472633;
+    --text: #FFE9E2;
+    --dim: #D8AEA9;
+    --dim-2: #AE8588;
+    --border: #603342;
+    --accent: #FF8A83;
+    --accent-soft: #522632;
+    --on-accent: #321018;
+    --focus-ring: #FFB3A9;
+    --crit: #FF858B;
+    --warning: #F5BC61;
+    --success: #72D993;
+    --status-planning: #C9A3FF;
+    --status-handoff: #75CEE6;
+    --overlay: rgb(0 0 0 / 0.7);
+    --overlay-soft: rgb(0 0 0 / 0.58);
+    --shadow-card: 0 1px 2px rgb(0 0 0 / 0.24), 0 8px 24px -5px rgb(0 0 0 / 0.42);
+    --shadow-modal: 0 24px 70px rgb(0 0 0 / 0.62);
+  }
+}

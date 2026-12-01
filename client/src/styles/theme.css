@@ -1,0 +1,72 @@
+/*
+ * CLONE THEME — the one file to edit when rebranding an app.
+ * Components consume semantic tokens only; keep layout and behavior elsewhere.
+ */
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 26px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #EFF3F8;
+  --surface: #FFFFFF;
+  --surface-2: #E3E9F1;
+  --text: #18202E;
+  --dim: #5F7289;
+  --dim-2: #8295AD;
+  --border: #D0D9E5;
+  --accent: #395E8A;
+  --accent-soft: #E7EFF9;
+  --on-accent: #FFFFFF;
+  --focus-ring: #264D78;
+  --crit: #9B2C2C;
+  --warning: #A85D00;
+  --success: #18733A;
+  --status-planning: #6D4CC7;
+  --status-handoff: #16769F;
+  --overlay: rgb(0 0 0 / 0.55);
+  --overlay-soft: rgb(0 0 0 / 0.45);
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius: 16px;
+  --radius-lg: 22px;
+  --font-sans: "Inter", "Geist Sans", ui-sans-system, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.05), 0 6px 20px -4px rgb(0 0 0 / 0.06);
+  --shadow-modal: 0 24px 70px rgb(0 0 0 / 0.28);
+  --motion-fast: 180ms;
+  --motion-normal: 300ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111A27;
+    --surface: #1B2738;
+    --surface-2: #253651;
+    --text: #E6EDF6;
+    --dim: #9EB0C6;
+    --dim-2: #7E93AD;
+    --border: #2D3E5A;
+    --accent: #7FB0E0;
+    --accent-soft: #1E324E;
+    --on-accent: #0D1928;
+    --focus-ring: #A7D0F5;
+    --crit: #E86A6A;
+    --warning: #F6B94B;
+    --success: #61D58A;
+    --status-planning: #B6A0FF;
+    --status-handoff: #72C8EF;
+    --overlay: rgb(0 0 0 / 0.68);
+    --overlay-soft: rgb(0 0 0 / 0.55);
+    --shadow-card: 0 1px 2px rgb(0 0 0 / 0.22), 0 8px 24px -5px rgb(0 0 0 / 0.38);
+    --shadow-modal: 0 24px 70px rgb(0 0 0 / 0.58);
+  }
+}

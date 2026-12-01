@@ -1,0 +1,22 @@
+{
+  "accessMode": "shared",
+  "appUrl": "https://muse-cloudflare-app-template.<your-subdomain>.workers.dev",
+  "authProfile": "per-person-keys",
+  "dataDatabaseId": "REPLACE_ME",
+  "dataDatabaseName": "muse-cloudflare-app-template-data",
+  "databaseId": "REPLACE_ME",
+  "databaseName": "muse-cloudflare-app-template-requests",
+  "deployMode": "per-app-db",
+  "displayName": "Muse Cloudflare App Template",
+  "feedbackTable": "feedback",
+  "notes": [
+    "Copy this template before editing. Run ./scripts/bootstrap.sh from the copy.",
+    "Keep slug lowercase and DNS-safe: letters, digits, and hyphens."
+  ],
+  "repoPath": "$HOME/workspace/muse-cloudflare-app-template",
+  "schemaVersion": 1,
+  "showInstallPrompt": true,
+  "slug": "muse-cloudflare-app-template",
+  "tablePrefix": "muse_cloudflare_app_template_",
+  "workerSubdomain": "<your-subdomain>"
+}

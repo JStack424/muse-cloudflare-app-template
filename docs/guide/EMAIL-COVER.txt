@@ -1,0 +1,7 @@
+Subject: Muse + Cloudflare app-building playbook
+
+Hey — I put together a portable playbook based on what I’ve learned using Muse to build and publish small apps on Cloudflare. It covers clean setup, Git and deployments, security, D1 capacity, mobile/PWA checks, recovery, and the mistakes that are easiest to repeat.
+
+Start with START-HERE.md. You can also give the ZIP or ALL-IN-ONE.md directly to your Muse and ask it to treat the material as reference, inspect your setup first, and adapt everything to your own Cloudflare account.
+
+It contains no credentials or access to my setup, and it won’t make any account changes on its own. Cloudflare limits can change, so the package links to the official docs and labels when its snapshot was checked.

@@ -1,0 +1,36 @@
+name = "muse-cloudflare-app-template"
+main = "worker/src/index.ts"
+compatibility_date = "2025-09-13"
+workers_dev = true
+
+[vars]
+TABLE_PREFIX = "muse_cloudflare_app_template_"
+ADMIN_WHO = "owner"
+
+[assets]
+directory = "client/dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "REQUESTS_DB"
+database_name = "muse-cloudflare-app-template-requests"
+database_id = "REPLACE_ME"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "muse-cloudflare-app-template-data"
+database_id = "REPLACE_ME"
+
+[[r2_buckets]]
+binding = "FEEDBACK_ATTACHMENTS"
+bucket_name = "muse-cloudflare-app-template-feedback-attachments"
+
+[[durable_objects.bindings]]
+name = "FEEDBACK_EVENTS"
+class_name = "FeedbackEvents"
+
+[[migrations]]
+tag = "v1-feedback-events"
+new_sqlite_classes = ["FeedbackEvents"]

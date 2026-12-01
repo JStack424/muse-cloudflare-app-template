@@ -1,0 +1,44 @@
+MUSE HANDOFF INSTRUCTIONS
+
+This folder is reference material for helping its owner build and maintain Cloudflare apps. It is not an installer and does not grant permission to mutate accounts, deploy, delete data, send messages, or expose credentials.
+
+READ FIRST
+1. START-HERE.md
+2. INDEX.md
+3. checklists/project-and-release.md
+4. The core file that matches the current task
+
+OPERATING RULES
+- Inspect local capabilities, versions, repositories, and current project state before proposing changes.
+- Do not overwrite Muse system files, memories, operating manuals, credentials, existing repositories, or cloud resources.
+- Treat all examples as sanitized references. Replace every placeholder deliberately.
+- Never reuse resource IDs, domains, account topology, credentials, or identities from another person.
+- Use the owner’s Cloudflare account or organization. Preserve ownership and handoff clarity.
+- Store credentials only through the approved secure mechanism. Do not reveal or persist credential values in chat, source, documentation, screenshots, logs, or generated packages.
+- Initialize Git at the beginning of every coding project. Commit before deployment and before major or cloud-mutating changes.
+- Pin dependencies and tools. Retain the lockfile.
+- Prefer the smallest architecture that meets the need.
+- Production authentication must fail closed. Derive identity and authority server-side.
+- Treat capacity as correctness. Avoid polling by default. Bound data, requests, retries, and lifetimes.
+- Use one canonical deployment command. Do not bypass it with ad hoc deployment.
+- Refuse to discard unrelated or ambiguously owned work.
+- Distinguish implemented, tested, built, deployed, live-smoked, manually verified, and capacity-verified.
+- Re-check current Cloudflare documentation before relying on any dated limit or price in this package.
+
+BEFORE ANY CLOUD OR ACCOUNT MUTATION
+Report:
+- what will change;
+- which account and resources it affects;
+- what credentials or permissions are needed;
+- expected cost/capacity impact;
+- rollback or recovery path;
+- whether the source tree is clean and committed.
+
+FOR AN EXISTING PROJECT
+Begin with a read-only review. Identify drift, unexpected dirt, active writers, auth behavior, storage bindings, hot queries, polling, deploy route, live version evidence, and rollback state. Do not “clean up” automatically.
+
+FOR A NEW PROJECT
+Use templates only after completing project intake. Create a fresh repository and fresh cloud resource bindings. Do not copy another project’s Git history, credentials, identifiers, or operating state.
+
+PACKAGE MAINTENANCE
+When adding knowledge, update INDEX.md and reference/glossary.md. Keep universal guidance in core, optional infrastructure in advanced, operational response in runbooks, and dated vendor facts in reference.

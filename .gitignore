@@ -1,0 +1,17 @@
+node_modules/
+client/dist/
+client/src/version.ts
+worker/src/version.ts
+.wrangler/
+.cf-token
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+app-secrets.json
+
+.admin-key
+
+__pycache__/
+*.pyc
+builds.log
